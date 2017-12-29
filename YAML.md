@@ -17,3 +17,6 @@ print(yaml.dump(myaml, default_flow_style=False, default_style=''))
 with open('puzhen.yml','w') as outfile:
      yaml.dump(myaml, outfile, default_flow_style=False)
 ```
+
+## Explicit document
+[click here](http://yaml.readthedocs.io/en/latest/example.html)
